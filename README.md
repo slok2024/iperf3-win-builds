@@ -1,4 +1,4 @@
-<img width="1282" height="894" alt="image" src="https://github.com/user-attachments/assets/e0293f17-ca8c-420f-920c-57358aeb13e3" />
+<img width="1282" height="1037" alt="image" src="https://github.com/user-attachments/assets/cce5221e-a1b8-434c-8808-567da3432a05" />
 
 
 使用py做了一个简单的UI界面，方便操作。
